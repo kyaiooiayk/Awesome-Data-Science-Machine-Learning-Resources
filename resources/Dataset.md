@@ -4,6 +4,7 @@
 
 ## Sources
 - [Kaggle](https://www.kaggle.com/) is probably the most knowns in the data science community. The platform offers both code & data. It has over 50,000 public datasets and 400,000 public notebooks.
+- [BotsTest](https://botstest.com/) is a robotics resource index where users can locate embodied AI datasets by task and follow the publishers’ original links.
 - [Datahub.io](https://datahub.io/) is a platform mostly focused on business and finance. 
 - [Graviiy open datasets](https://gas.graviti.com/open-datasets) is relatively new and provides high-quality datasets mostly for computer vision.
 ***
